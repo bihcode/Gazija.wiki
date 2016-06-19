@@ -17,13 +17,13 @@ mw.user.tokens.set({"editToken":"f42124d4a99e0ae7a36b35b526c8930f5765f270+\\","p
 <script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=vector"></script>
 <meta name="generator" content="MediaWiki 1.28.0-wmf.6"/>
 <meta name="referrer" content="origin-when-cross-origin"/>
-<link rel="alternate" href="android-app://org.wikipedia/http/sh.m.wikipedia.org/wiki/Glavna_stranica"/>
+<link rel="alternate" href="android-app://org.wikipedia/http/ba.m.wikipedia.org/wiki/Glavna_stranica"/>
 <link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png"/>
 <link rel="shortcut icon" href="/static/favicon/wikipedia.ico"/>
 <link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="Wikipedia (sh)"/>
-<link rel="EditURI" type="application/rsd+xml" href="//sh.wikipedia.org/w/api.php?action=rsd"/>
+<link rel="EditURI" type="application/rsd+xml" href="//ba.wikipedia.org/w/api.php?action=rsd"/>
 <link rel="copyright" href="//creativecommons.org/licenses/by-sa/3.0/"/>
-<link rel="canonical" href="https://sh.wikipedia.org/wiki/Glavna_stranica"/>
+<link rel="canonical" href="https://ba.wikipedia.org/wiki/Glavna_stranica"/>
 <link rel="dns-prefetch" href="//meta.wikimedia.org" />
 </head>
 <body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Glavna_stranica rootpage-Glavna_stranica skin-vector action-view">
@@ -49,7 +49,7 @@ mw.user.tokens.set({"editToken":"f42124d4a99e0ae7a36b35b526c8930f5765f270+\\","p
 <table style="width:280px; border:none; background:none;">
 <tr>
 <td style="width:280px; text-align:center; white-space:nowrap; color:#000;">
-<div style="font-size:162%; border:none; margin:0; padding:.1em; color:#000;">Dobrodošli na <a href="/wiki/Srpskohrvatska_Wikipedija" title="Srpskohrvatska Wikipedija">srpskohrvatsku Wikipediju</a>,</div>
+<div style="font-size:162%; border:none; margin:0; padding:.1em; color:#000;">Dobrodošli na <a href="/wiki/BIH_Wikipedija" title="BIH Wikipedija">BIH Wikipediju</a>,</div>
 <div style="top:+0.2em; font-size:95%;">slobodnu <a href="/wiki/Enciklopedija" title="Enciklopedija">enciklopediju</a> koju <a href="/wiki/Wikipedia:Kurs/Te%C4%8Daj" title="Wikipedia:Kurs/Tečaj">svatko može uređivati</a>.</div>
 <div id="articlecount" style="font-size:85%;"><a href="/wiki/Posebno:Statistike" title="Posebno:Statistike">433,548</a> članaka na <a href="/wiki/Srpskohrvatski_jezik" title="Srpskohrvatski jezik">srpskohrvatskom jeziku</a></div>
 </td>
